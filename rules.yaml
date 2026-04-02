@@ -1,0 +1,25 @@
+rules:
+  - target: "Expenses:taxes:vat"
+    description: "Vat" 
+    filters:
+      Opis operacji: "podatkowy"
+      Tytuł: "vat-7"
+ 
+  - target: "Expenses:taxes:ppe"
+    description: "Vat" 
+    filters:
+      Opis operacji: "podatkowy"
+      Tytuł: "ppe"
+
+  - target: "Expenses:Pensja:Wypłata"
+    filters:
+      Opis operacji: "Przelew własny"
+
+  - target: "Expenses:Leasing:BNP:Kia"
+    filters:
+      Numer konta: "XYZ"
+
+  - target: "Expenses:Groceries"
+    filters:
+      Opis operacji: ["BIEDRONKA", "LIDL", "ZABKA"]
+
